@@ -1,0 +1,459 @@
+.page {
+  display: grid;
+  min-height: 100vh;
+  grid-template-columns: minmax(290px, 0.82fr) minmax(420px, 1.18fr);
+  background: #ffffff;
+}
+
+.introPanel {
+  position: relative;
+  display: flex;
+  min-height: 100vh;
+  flex-direction: column;
+  justify-content: space-between;
+  overflow: hidden;
+  padding: 38px clamp(28px, 5vw, 72px);
+  background:
+    radial-gradient(ellipse at 12% 91%, rgba(87, 144, 244, 0.48), transparent 35%),
+    radial-gradient(ellipse at 100% 10%, rgba(52, 124, 245, 0.42), transparent 38%),
+    linear-gradient(150deg, #0b2452 0%, #0e3577 53%, #155eef 100%);
+  color: #ffffff;
+}
+
+.introPanel::after {
+  position: absolute;
+  right: -120px;
+  bottom: -180px;
+  width: 450px;
+  height: 330px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 50%;
+  box-shadow:
+    0 0 0 35px rgba(255, 255, 255, 0.035),
+    0 0 0 75px rgba(255, 255, 255, 0.025);
+  content: "";
+}
+
+.brand,
+.mobileBrand {
+  position: relative;
+  z-index: 1;
+  display: inline-flex;
+  width: fit-content;
+  align-items: center;
+  gap: 9px;
+  color: #ffffff;
+  font-size: 19px;
+  font-weight: 800;
+  letter-spacing: -0.8px;
+}
+
+.brand strong,
+.mobileBrand strong {
+  color: #a9c8ff;
+}
+
+.brandMark {
+  display: inline-flex;
+  width: 35px;
+  color: #ffffff;
+}
+
+.brandMark svg {
+  width: 100%;
+}
+
+.introCopy {
+  position: relative;
+  z-index: 1;
+  max-width: 430px;
+  margin: 20px 0 34px;
+}
+
+.eyebrow {
+  color: #9fc2ff;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.6px;
+}
+
+.introCopy h1 {
+  max-width: 400px;
+  margin: 17px 0 12px;
+  font-size: clamp(35px, 4vw, 49px);
+  font-weight: 800;
+  letter-spacing: -2.3px;
+  line-height: 1.12;
+}
+
+.introCopy p {
+  max-width: 350px;
+  margin: 0;
+  color: #d7e4fb;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.introCopy ul {
+  display: grid;
+  gap: 14px;
+  margin: 30px 0 0;
+  padding: 0;
+  color: #f0f5ff;
+  font-size: 12px;
+  font-weight: 600;
+  list-style: none;
+}
+
+.introCopy li {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+}
+
+.introCopy li::before {
+  display: grid;
+  width: 20px;
+  height: 20px;
+  place-items: center;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.15);
+  color: #ffffff;
+  content: "✓";
+  font-size: 11px;
+}
+
+.panelFooter {
+  position: relative;
+  z-index: 1;
+  margin: 0;
+  color: #b7ccef;
+  font-size: 10px;
+}
+
+.formPanel {
+  display: grid;
+  min-height: 100vh;
+  place-items: center;
+  padding: 48px 32px;
+  background: #ffffff;
+}
+
+.formContainer {
+  width: min(100%, 400px);
+}
+
+.mobileBrand {
+  display: none;
+  color: #10244e;
+}
+
+.mobileBrand .brandMark {
+  color: #155eef;
+}
+
+.mobileBrand strong {
+  color: #155eef;
+}
+
+.formHeading {
+  margin-bottom: 27px;
+}
+
+.formHeading .eyebrow {
+  color: #155eef;
+}
+
+.formHeading h2 {
+  margin: 9px 0 8px;
+  color: #10244e;
+  font-size: 29px;
+  font-weight: 800;
+  letter-spacing: -1.15px;
+}
+
+.formHeading p {
+  margin: 0;
+  color: #718099;
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+.formLoading {
+  min-height: 300px;
+  color: #718099;
+  font-size: 13px;
+}
+
+.formBody {
+  width: 100%;
+}
+
+.form {
+  display: grid;
+  gap: 17px;
+}
+
+.field {
+  display: grid;
+  gap: 7px;
+}
+
+.field label,
+.labelRow label {
+  color: #263c60;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.field input {
+  width: 100%;
+  min-height: 45px;
+  border: 1px solid #dfe7f2;
+  border-radius: 8px;
+  outline: none;
+  background: #ffffff;
+  color: #19345f;
+  font: inherit;
+  font-size: 12px;
+  padding: 0 13px;
+  transition:
+    border-color 150ms ease,
+    box-shadow 150ms ease;
+}
+
+.field input::placeholder {
+  color: #a0adbf;
+}
+
+.field input:focus {
+  border-color: #7aa4f8;
+  box-shadow: 0 0 0 3px rgba(21, 94, 239, 0.11);
+}
+
+.field input[aria-invalid="true"] {
+  border-color: #dc5656;
+}
+
+.labelRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.labelRow a,
+.registerPrompt a {
+  color: #155eef;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.labelRow a:hover,
+.registerPrompt a:hover {
+  color: #1043ac;
+  text-decoration: underline;
+}
+
+.passwordInput {
+  position: relative;
+}
+
+.passwordInput input {
+  padding-right: 47px;
+}
+
+.visibilityButton {
+  position: absolute;
+  top: 50%;
+  right: 7px;
+  display: grid;
+  width: 34px;
+  height: 34px;
+  place-items: center;
+  border: 0;
+  border-radius: 6px;
+  background: transparent;
+  color: #8190a7;
+  cursor: pointer;
+  transform: translateY(-50%);
+}
+
+.visibilityButton:hover {
+  background: #f2f6fc;
+  color: #155eef;
+}
+
+.visibilityButton svg {
+  width: 18px;
+  height: 18px;
+}
+
+.fieldError {
+  color: #b42318;
+  font-size: 10px;
+}
+
+.formError {
+  margin: -2px 0 0;
+  padding: 10px 12px;
+  border: 1px solid #f3c6c3;
+  border-radius: 7px;
+  background: #fff5f4;
+  color: #a32920;
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+.successMessage {
+  margin: -2px 0 0;
+  padding: 10px 12px;
+  border: 1px solid #b7e4c7;
+  border-radius: 7px;
+  background: #f0fff4;
+  color: #23643b;
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+.successMessage a {
+  color: #155eef;
+  font-weight: 700;
+}
+
+.submitButton,
+.googleButton {
+  display: flex;
+  width: 100%;
+  min-height: 45px;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  border-radius: 8px;
+  cursor: pointer;
+  font: inherit;
+  font-size: 12px;
+  font-weight: 700;
+  transition:
+    background 150ms ease,
+    box-shadow 150ms ease,
+    transform 150ms ease;
+}
+
+.submitButton {
+  margin-top: 2px;
+  border: 1px solid #155eef;
+  background: #155eef;
+  box-shadow: 0 5px 13px rgba(21, 94, 239, 0.16);
+  color: #ffffff;
+}
+
+.submitButton:hover:not(:disabled) {
+  transform: translateY(-1px);
+  background: #104fd1;
+  box-shadow: 0 8px 18px rgba(21, 94, 239, 0.22);
+}
+
+.googleButton {
+  border: 1px solid #dfe7f2;
+  background: #ffffff;
+  color: #263c60;
+}
+
+.googleButton:hover:not(:disabled) {
+  background: #f8faff;
+  border-color: #b9c9e2;
+}
+
+.submitButton:disabled,
+.googleButton:disabled,
+.visibilityButton:disabled {
+  cursor: not-allowed;
+  opacity: 0.7;
+}
+
+.googleIcon {
+  width: 17px;
+  height: 17px;
+}
+
+.divider {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  margin: 20px 0 15px;
+  color: #96a2b4;
+  font-size: 10px;
+}
+
+.divider span:first-child,
+.divider span:last-child {
+  height: 1px;
+  flex: 1;
+  background: #e9eef5;
+}
+
+.registerPrompt {
+  margin: 21px 0 0;
+  color: #6d7c93;
+  font-size: 11px;
+  text-align: center;
+}
+
+.registerPrompt a {
+  font-size: inherit;
+}
+
+.termsNote {
+  margin: 27px 0 0;
+  color: #9aa6b8;
+  font-size: 9px;
+  text-align: center;
+}
+
+@media (max-width: 760px) {
+  .page {
+    grid-template-columns: 1fr;
+  }
+
+  .introPanel {
+    min-height: auto;
+    padding: 22px 24px 26px;
+  }
+
+  .introCopy {
+    margin: 32px 0 4px;
+  }
+
+  .introCopy h1 {
+    margin-top: 11px;
+    font-size: 32px;
+  }
+
+  .introCopy p {
+    font-size: 12px;
+  }
+
+  .introCopy ul,
+  .panelFooter {
+    display: none;
+  }
+
+  .formPanel {
+    min-height: auto;
+    padding: 38px 24px 50px;
+  }
+}
+
+@media (max-width: 440px) {
+  .introPanel {
+    padding: 18px 20px 23px;
+  }
+
+  .formPanel {
+    padding: 33px 20px 42px;
+  }
+
+  .formHeading h2 {
+    font-size: 26px;
+  }
+}

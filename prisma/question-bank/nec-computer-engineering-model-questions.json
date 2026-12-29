@@ -1,0 +1,1310 @@
+{
+  "slug": "nec-computer-engineering-model-questions",
+  "title": "NEC Computer Engineering (ACtE) Model Examination",
+  "description": "A 100-question Computer Engineering model paper for Nepal Engineering Council registration exam practice.",
+  "sourceDisclaimer": "The supplied paper states that its answers are not an official key. Flagged questions include source verification notes.",
+  "durationMinutes": 120,
+  "totalMarks": 100,
+  "questions": [
+    {
+      "number": 1,
+      "prompt": "Decibel relation for power gain is:",
+      "options": {
+        "A": "N(dB) = 20 log10(V2^2 / V1^2) + 20 log10(Z1 / Z2)",
+        "B": "N(dB) = 10 log10(V2^2 / V1^2) + 10 log10(Z1 / Z2)",
+        "C": "N(dB) = 20 log10(V2 / V1) + 10 log10(Z2 / Z1)",
+        "D": "N(dB) = 10 log10(V2 / V1) + 10 log10(Z2 / Z1)"
+      },
+      "correctOption": "B",
+      "needsReview": false,
+      "reviewNote": null
+    },
+    {
+      "number": 2,
+      "prompt": "Maximum power that can be transfer from source to load is:",
+      "options": {
+        "A": "25%",
+        "B": "75%",
+        "C": "50%",
+        "D": "100%"
+      },
+      "correctOption": "C",
+      "needsReview": false,
+      "reviewNote": null
+    },
+    {
+      "number": 3,
+      "prompt": "Power factor R/Z has maximum value of:",
+      "options": {
+        "A": "0.0",
+        "B": "0.5",
+        "C": "1.0",
+        "D": "1.5"
+      },
+      "correctOption": "C",
+      "needsReview": false,
+      "reviewNote": null
+    },
+    {
+      "number": 4,
+      "prompt": "EEPROM has drain and floating gate gap of .....",
+      "options": {
+        "A": "5 nm",
+        "B": "10 nm",
+        "C": "12 nm",
+        "D": "15 nm"
+      },
+      "correctOption": "B",
+      "needsReview": false,
+      "reviewNote": null
+    },
+    {
+      "number": 5,
+      "prompt": "Heisenberg principle of uncertainty says:",
+      "options": {
+        "A": "Signal of 10Hz can be generated.",
+        "B": "Signal of 10MHz can be generated.",
+        "C": "Signal of 100MHz can be generated.",
+        "D": "Signal of band 100MHz-105MHz can be generated"
+      },
+      "correctOption": "D",
+      "needsReview": false,
+      "reviewNote": null
+    },
+    {
+      "number": 6,
+      "prompt": "UHF frequency signal can be amplified using:",
+      "options": {
+        "A": "Class A amplifier",
+        "B": "Class AB amplifier",
+        "C": "Class C amplifier",
+        "D": "Class B amplifier"
+      },
+      "correctOption": "C",
+      "needsReview": true,
+      "reviewNote": "Class C is the usual RF power amplifier, but the question is loosely worded."
+    },
+    {
+      "number": 7,
+      "prompt": "Two’s complement of 00011011 is:",
+      "options": {
+        "A": "11100100",
+        "B": "11100101",
+        "C": "11000101",
+        "D": "11110001"
+      },
+      "correctOption": "B",
+      "needsReview": false,
+      "reviewNote": null
+    },
+    {
+      "number": 8,
+      "prompt": "Elementary building block of combinational circuit is:",
+      "options": {
+        "A": "Logic gate",
+        "B": "Flip-flop",
+        "C": "Both logic gate and flip-flop",
+        "D": "Memory"
+      },
+      "correctOption": "A",
+      "needsReview": false,
+      "reviewNote": null
+    },
+    {
+      "number": 9,
+      "prompt": "Synchronous circuit that changes its state at specific clock signal is:",
+      "options": {
+        "A": "Event driven",
+        "B": "Clock driven",
+        "C": "Pulse driven",
+        "D": "Frequency driven"
+      },
+      "correctOption": "B",
+      "needsReview": false,
+      "reviewNote": null
+    },
+    {
+      "number": 10,
+      "prompt": "Bandwidth of microprocessor represents:",
+      "options": {
+        "A": "Clock speed",
+        "B": "Width of internal bus",
+        "C": "Number of bit processed/instruction",
+        "D": "Number of bit processed/sec"
+      },
+      "correctOption": "D",
+      "needsReview": true,
+      "reviewNote": "Some books define it as bits per instruction (c)."
+    },
+    {
+      "number": 11,
+      "prompt": "PPI 8255 has internal bus of size:",
+      "options": {
+        "A": "4 bit",
+        "B": "8 bit",
+        "C": "16 bit",
+        "D": "32 bit"
+      },
+      "correctOption": "B",
+      "needsReview": false,
+      "reviewNote": null
+    },
+    {
+      "number": 12,
+      "prompt": "Interrupt Service Route (ISR) executes",
+      "options": {
+        "A": "Before execution of current instructions",
+        "B": "With pause of current instructions",
+        "C": "After execution of current instructions",
+        "D": "With execution of no instruction"
+      },
+      "correctOption": "B",
+      "needsReview": false,
+      "reviewNote": null
+    },
+    {
+      "number": 13,
+      "prompt": "Which of the following is not a data type in C?",
+      "options": {
+        "A": "int",
+        "B": "float",
+        "C": "String",
+        "D": "char"
+      },
+      "correctOption": "C",
+      "needsReview": false,
+      "reviewNote": null
+    },
+    {
+      "number": 14,
+      "prompt": "What is the size of a pointer in C?",
+      "options": {
+        "A": "1 byte",
+        "B": "2 bytes",
+        "C": "4 bytes",
+        "D": "It depends on the system architecture"
+      },
+      "correctOption": "D",
+      "needsReview": false,
+      "reviewNote": null
+    },
+    {
+      "number": 15,
+      "prompt": "Which access specifier is used to make the members of a class accessible only within the same class?",
+      "options": {
+        "A": "public",
+        "B": "private",
+        "C": "protected",
+        "D": "public and protected"
+      },
+      "correctOption": "B",
+      "needsReview": false,
+      "reviewNote": null
+    },
+    {
+      "number": 16,
+      "prompt": "What is operator overloading in C++?",
+      "options": {
+        "A": "Defining a new operator.",
+        "B": "Overriding an existing operator.",
+        "C": "Changing the behaviour of an existing operator.",
+        "D": "Changing the behaviour of new operator."
+      },
+      "correctOption": "C",
+      "needsReview": false,
+      "reviewNote": null
+    },
+    {
+      "number": 17,
+      "prompt": "What is the difference between ifstream and ofstream in C++?",
+      "options": {
+        "A": "ifstream is used for input, while ofstream is used for output.",
+        "B": "ofstream is used for input, while ifstream is used for output.",
+        "C": "both are used as input.",
+        "D": "both are used as output"
+      },
+      "correctOption": "A",
+      "needsReview": false,
+      "reviewNote": null
+    },
+    {
+      "number": 18,
+      "prompt": "What is a class template in C++?",
+      "options": {
+        "A": "A class that can be used to create objects of different types.",
+        "B": "A function that can be used to create objects of different types.",
+        "C": "A variable that can be used to create objects of different types.",
+        "D": "A character that can be used to create objects of different types."
+      },
+      "correctOption": "A",
+      "needsReview": false,
+      "reviewNote": null
+    },
+    {
+      "number": 19,
+      "prompt": "What is the purpose of the control unit in a CPU?",
+      "options": {
+        "A": "To perform arithmetic and logical operations on data.",
+        "B": "To store and retrieve data from memory.",
+        "C": "To interpret instructions and control the flow of data within the CPU.",
+        "D": "To print data from memory"
+      },
+      "correctOption": "C",
+      "needsReview": false,
+      "reviewNote": null
+    },
+    {
+      "number": 20,
+      "prompt": "What is the purpose of the cache replacement policy?",
+      "options": {
+        "A": "To determine which data to store in the cache.",
+        "B": "To determine which data to evict from the cache when space is needed.",
+        "C": "To determine how many levels of cache to use.",
+        "D": "To determined which data to store in RAM."
+      },
+      "correctOption": "B",
+      "needsReview": false,
+      "reviewNote": null
+    },
+    {
+      "number": 21,
+      "prompt": "Which of the following is not a type of DMA transfer mode?",
+      "options": {
+        "A": "Burst mode",
+        "B": "Cycle-stealing mode",
+        "C": "Interrupt mode",
+        "D": "Instruction mode."
+      },
+      "correctOption": "D",
+      "needsReview": true,
+      "reviewNote": "Neither (c) nor (d) is a standard DMA mode."
+    },
+    {
+      "number": 22,
+      "prompt": "An instruction set refers to a set of -----------",
+      "options": {
+        "A": "rules for writing code in a specific programming language.",
+        "B": "instructions that a processor can execute.",
+        "C": "input/output operations that a processor can perform.",
+        "D": "printing command"
+      },
+      "correctOption": "B",
+      "needsReview": false,
+      "reviewNote": null
+    },
+    {
+      "number": 23,
+      "prompt": "What is a real-time kernel?",
+      "options": {
+        "A": "The core component of a real-time operating system.",
+        "B": "The user interface of a real-time operating system.",
+        "C": "The hardware component of a real-time operating system.",
+        "D": "The core component of a real-time pointer system."
+      },
+      "correctOption": "A",
+      "needsReview": false,
+      "reviewNote": null
+    },
+    {
+      "number": 24,
+      "prompt": "What is a signal in VHDL?",
+      "options": {
+        "A": "A variable used to store a value in a digital circuit.",
+        "B": "A physical wire used to transmit data in a digital circuit.",
+        "C": "A function used to perform a specific task in VHDL.",
+        "D": "A file used to store a specific task."
+      },
+      "correctOption": "B",
+      "needsReview": false,
+      "reviewNote": null
+    },
+    {
+      "number": 25,
+      "prompt": "Which of the following is an example of a physical layer protocol?",
+      "options": {
+        "A": "Ethernet",
+        "B": "TCP",
+        "C": "HTTP",
+        "D": "ISP"
+      },
+      "correctOption": "A",
+      "needsReview": false,
+      "reviewNote": null
+    },
+    {
+      "number": 26,
+      "prompt": "The PPP of the OSI model operates at ---------------",
+      "options": {
+        "A": "Physical layer",
+        "B": "Data link layer",
+        "C": "Network layer",
+        "D": "Transport layer"
+      },
+      "correctOption": "B",
+      "needsReview": false,
+      "reviewNote": null
+    },
+    {
+      "number": 27,
+      "prompt": "Which of the following is a type of routing algorithm used in the network layer?",
+      "options": {
+        "A": "Link-state routing",
+        "B": "Distance-vector routing",
+        "C": "Path-vector routing",
+        "D": "All of the above."
+      },
+      "correctOption": "D",
+      "needsReview": false,
+      "reviewNote": null
+    },
+    {
+      "number": 28,
+      "prompt": "Which protocol is responsible for error detection and correction at the transport layer?",
+      "options": {
+        "A": "TCP",
+        "B": "UDP",
+        "C": "ICMP",
+        "D": "ARP"
+      },
+      "correctOption": "A",
+      "needsReview": false,
+      "reviewNote": null
+    },
+    {
+      "number": 29,
+      "prompt": "Which application layer protocol is used for sending and receiving emails? *",
+      "options": {
+        "A": "HTTP",
+        "B": "FTP",
+        "C": "SMTP",
+        "D": "POP"
+      },
+      "correctOption": "C",
+      "needsReview": true,
+      "reviewNote": "SMTP sends mail; POP only retrieves it."
+    },
+    {
+      "number": 30,
+      "prompt": "Which of the following is not a common type of firewall?",
+      "options": {
+        "A": "Packet-filtering firewall",
+        "B": "Stateful inspection firewall",
+        "C": "Proxy firewall",
+        "D": "Encryption firewall"
+      },
+      "correctOption": "D",
+      "needsReview": false,
+      "reviewNote": null
+    },
+    {
+      "number": 31,
+      "prompt": "What are the basic limitations of finite state machine?",
+      "options": {
+        "A": "It cannot remember grammar for a language",
+        "B": "It cannot remember arbitrarily large amount of information",
+        "C": "It cannot remember language generated from a grammar",
+        "D": "In cannot remember state transitions"
+      },
+      "correctOption": "B",
+      "needsReview": false,
+      "reviewNote": null
+    },
+    {
+      "number": 32,
+      "prompt": "Which of the following Machine is specific for Context free grammar?",
+      "options": {
+        "A": "Finite state automata",
+        "B": "Push down automata",
+        "C": "Linear bounded automata",
+        "D": "Turing Machine"
+      },
+      "correctOption": "B",
+      "needsReview": false,
+      "reviewNote": null
+    },
+    {
+      "number": 33,
+      "prompt": "Turing machine (TM) is more powerful than FMS (Finite State Machine) because",
+      "options": {
+        "A": "tape movement is confined to one direction",
+        "B": "it has no finite state",
+        "C": "it has the capability to remember arbitrarily long sequences of input symbols",
+        "D": "it has finite state"
+      },
+      "correctOption": "C",
+      "needsReview": false,
+      "reviewNote": null
+    },
+    {
+      "number": 34,
+      "prompt": "Which of these clustering technique permits a convenient graphical display?",
+      "options": {
+        "A": "Agglomerative clustering",
+        "B": "Hierarchical clustering",
+        "C": "Probabilistic model-based clustering",
+        "D": "Partition-based clustering"
+      },
+      "correctOption": "B",
+      "needsReview": false,
+      "reviewNote": null
+    },
+    {
+      "number": 35,
+      "prompt": "A straight line segment is translated by applying the transformation equation",
+      "options": {
+        "A": "P’=P+T",
+        "B": "Dx and Dy",
+        "C": "P’=P+P",
+        "D": "Cy"
+      },
+      "correctOption": "A",
+      "needsReview": false,
+      "reviewNote": null
+    },
+    {
+      "number": 36,
+      "prompt": "What does composite transformations means?",
+      "options": {
+        "A": "Transformations that can be done in sequence",
+        "B": "Transformations that cannot be done in sequence",
+        "C": "Transformations that can be done simultaneously",
+        "D": "Transformations that cannot be done simultaneously"
+      },
+      "correctOption": "A",
+      "needsReview": false,
+      "reviewNote": null
+    },
+    {
+      "number": 37,
+      "prompt": "............................ level is where the model becomes compatible and executable code",
+      "options": {
+        "A": "Abstract level",
+        "B": "Application level",
+        "C": "Implementation level",
+        "D": "All of the above"
+      },
+      "correctOption": "C",
+      "needsReview": false,
+      "reviewNote": null
+    },
+    {
+      "number": 38,
+      "prompt": "What is the hash function used in the division method?",
+      "options": {
+        "A": "h(k) = k/m",
+        "B": "h(k) = k mod m",
+        "C": "h(k) = m/k",
+        "D": "h(k) = m mod k"
+      },
+      "correctOption": "B",
+      "needsReview": false,
+      "reviewNote": null
+    },
+    {
+      "number": 39,
+      "prompt": "Redundancy is reduced in a database table by using the ------------- form.",
+      "options": {
+        "A": "Abnormal",
+        "B": "Normal",
+        "C": "Special",
+        "D": "Exactly"
+      },
+      "correctOption": "B",
+      "needsReview": false,
+      "reviewNote": null
+    },
+    {
+      "number": 40,
+      "prompt": "It is advisable, to store the ---------before applying the actual transaction to the database.",
+      "options": {
+        "A": "Data",
+        "B": "Logs",
+        "C": "Receive",
+        "D": "Record"
+      },
+      "correctOption": "B",
+      "needsReview": false,
+      "reviewNote": null
+    },
+    {
+      "number": 41,
+      "prompt": "To enforce ............................... two functions are provided enter-critical and exit-critical, where each function takes as an argument the name of the resource that is the subject of competition.",
+      "options": {
+        "A": "Mutual Exclusion",
+        "B": "Synchronization",
+        "C": "Deadlock",
+        "D": "Starvation"
+      },
+      "correctOption": "A",
+      "needsReview": false,
+      "reviewNote": null
+    },
+    {
+      "number": 42,
+      "prompt": "If you wanted to require that a user enter an Administrator password to perform administrative tasks, what type of user account should you create for the user?",
+      "options": {
+        "A": "Administrator User account",
+        "B": "Standard User account",
+        "C": "Power User account",
+        "D": "Authenticated User account"
+      },
+      "correctOption": "B",
+      "needsReview": false,
+      "reviewNote": null
+    },
+    {
+      "number": 43,
+      "prompt": "The process to gather the software requirements from client, analyze and document them is known as .",
+      "options": {
+        "A": "Feasibility Study",
+        "B": "Requirement Gathering",
+        "C": "Requirement Engineering",
+        "D": "System Requirements Specification"
+      },
+      "correctOption": "C",
+      "needsReview": false,
+      "reviewNote": null
+    },
+    {
+      "number": 44,
+      "prompt": "What is reference architecture?",
+      "options": {
+        "A": "It is a reference model mapped onto software components",
+        "B": "It provided data flow with comments",
+        "C": "It provides data flow with pieces",
+        "D": "It is a reference model mapped onto software components & data flow with comments"
+      },
+      "correctOption": "D",
+      "needsReview": false,
+      "reviewNote": null
+    },
+    {
+      "number": 45,
+      "prompt": "Which of the following testing is sometime called as Acceptance testing?",
+      "options": {
+        "A": "White-box testing",
+        "B": "Grey box testing",
+        "C": "Alpha testing",
+        "D": "Beta testing"
+      },
+      "correctOption": "C",
+      "needsReview": true,
+      "reviewNote": "Some keys say (d) Beta testing."
+    },
+    {
+      "number": 46,
+      "prompt": "What is the purpose of representing system behaviour in OOAD?",
+      "options": {
+        "A": "To document system architecture and components",
+        "B": "To identify potential risks and challenges",
+        "C": "To understand and model the dynamic aspects of the system",
+        "D": "To create user interfaces and interactions"
+      },
+      "correctOption": "C",
+      "needsReview": false,
+      "reviewNote": null
+    },
+    {
+      "number": 47,
+      "prompt": "In object-oriented design, what does visibility refer to?",
+      "options": {
+        "A": "The physical appearance of an object.",
+        "B": "The accessibility of class members from other parts of the program.",
+        "C": "The process of creating instances of classes.",
+        "D": "The relationship between classes in a system."
+      },
+      "correctOption": "B",
+      "needsReview": false,
+      "reviewNote": null
+    },
+    {
+      "number": 48,
+      "prompt": "How are relationships between classes represented when mapping design to code? *",
+      "options": {
+        "A": "Through inheritance and implementation of interfaces.",
+        "B": "Through the use of composition and aggregation.",
+        "C": "Through static method calls and global variables.",
+        "D": "Through conditional statements and loops."
+      },
+      "correctOption": "A",
+      "needsReview": true,
+      "reviewNote": "(b) is also defensible."
+    },
+    {
+      "number": 49,
+      "prompt": "In which type of environment, the next state of the environment is completely determined by the current state and the action taken by the agent?",
+      "options": {
+        "A": "Observable environment",
+        "B": "Deterministic environment",
+        "C": "Episodic environment",
+        "D": "Static environment"
+      },
+      "correctOption": "B",
+      "needsReview": false,
+      "reviewNote": null
+    },
+    {
+      "number": 50,
+      "prompt": "Which searching technique is guaranteed to find the optimal solution in a state space search problem, assuming no path costs?",
+      "options": {
+        "A": "Depth-first search (DFS)",
+        "B": "Breadth-first search (BFS)",
+        "C": "Hill climbing",
+        "D": "A* search"
+      },
+      "correctOption": "B",
+      "needsReview": false,
+      "reviewNote": null
+    },
+    {
+      "number": 51,
+      "prompt": "What is the main goal of the resolution algorithm in inference?",
+      "options": {
+        "A": "To derive new logical axioms",
+        "B": "To simplify logical expressions",
+        "C": "To prove the satisfiability or un-satisfiability of a given set of logical statements",
+        "D": "To find contradictions in the knowledge base"
+      },
+      "correctOption": "C",
+      "needsReview": false,
+      "reviewNote": null
+    },
+    {
+      "number": 52,
+      "prompt": "What is the main goal of natural language understanding (NLU)?",
+      "options": {
+        "A": "Translating text from one language to another",
+        "B": "Generating human-like responses to user queries",
+        "C": "Analyzing and interpreting the meaning of natural language text",
+        "D": "Extracting entities and their relationships from a text"
+      },
+      "correctOption": "C",
+      "needsReview": false,
+      "reviewNote": null
+    },
+    {
+      "number": 53,
+      "prompt": "What is fuzzy learning in machine learning?",
+      "options": {
+        "A": "A type of learning algorithm that uses fuzzy logic to handle uncertain or imprecise data",
+        "B": "A learning technique that focuses on training neural networks with fuzzy inputs",
+        "C": "A method that uses fuzzy inference to make predictions based on labelled data",
+        "D": "A learning approach that emphasizes the use of fuzzy clustering algorithms"
+      },
+      "correctOption": "A",
+      "needsReview": false,
+      "reviewNote": null
+    },
+    {
+      "number": 54,
+      "prompt": "Which neural network architecture is commonly used for processing sequential data, such as time series or natural language?",
+      "options": {
+        "A": "Feed-forward neural network (FNN)",
+        "B": "Self-organizing map (SOM)",
+        "C": "Radial basis function network (RBFN)",
+        "D": "Recurrent neural network (RNN)"
+      },
+      "correctOption": "D",
+      "needsReview": false,
+      "reviewNote": null
+    },
+    {
+      "number": 55,
+      "prompt": "Standard dimensions (mm x mm) of A3 drawing sheet is",
+      "options": {
+        "A": "11.69 × 16.54",
+        "B": "29.7 × 42",
+        "C": "297 × 420",
+        "D": "420 × 280"
+      },
+      "correctOption": "C",
+      "needsReview": false,
+      "reviewNote": null
+    },
+    {
+      "number": 56,
+      "prompt": "Which of the following methods of charging depreciation of an asset has increased amount of depreciation as the age of asset increases",
+      "options": {
+        "A": "sum-of-year digit",
+        "B": "sinking fund",
+        "C": "diminishing balance",
+        "D": "straight line"
+      },
+      "correctOption": "B",
+      "needsReview": false,
+      "reviewNote": null
+    },
+    {
+      "number": 57,
+      "prompt": "The process of optimizing the project’s limited resources without extending the project duration is known as",
+      "options": {
+        "A": "project crashing",
+        "B": "resource levelling",
+        "C": "resource smoothing",
+        "D": "networking"
+      },
+      "correctOption": "C",
+      "needsReview": false,
+      "reviewNote": null
+    },
+    {
+      "number": 58,
+      "prompt": "The process of composing/raising the required fund from different sources such as equity, preferred stock, bond and debenture is known as *",
+      "options": {
+        "A": "capital structure planning",
+        "B": "project financing",
+        "C": "capital budgeting decision",
+        "D": "deducing earning per share"
+      },
+      "correctOption": "A",
+      "needsReview": true,
+      "reviewNote": "(b) Project financing is also used."
+    },
+    {
+      "number": 59,
+      "prompt": "In which of the following society, people used to seek their existence on growing plants for their cattle and domestic animals *",
+      "options": {
+        "A": "pastoral society",
+        "B": "tribal society",
+        "C": "horticultural society",
+        "D": "agricultural society"
+      },
+      "correctOption": "C",
+      "needsReview": true,
+      "reviewNote": "Wording is unclear; (a) is possible."
+    },
+    {
+      "number": 60,
+      "prompt": "According to Nepal Engineering Council Act, 2055 (Revised, 2079), all engineering academic institutions shall be ................................... in the Council.",
+      "options": {
+        "A": "affiliated",
+        "B": "united",
+        "C": "recognized",
+        "D": "associated"
+      },
+      "correctOption": "C",
+      "needsReview": false,
+      "reviewNote": null
+    },
+    {
+      "number": 61,
+      "prompt": "Which of the following is a passive circuit element?",
+      "options": {
+        "A": "Transistor",
+        "B": "Diode",
+        "C": "Resistor",
+        "D": "Operational Amplifier"
+      },
+      "correctOption": "C",
+      "needsReview": false,
+      "reviewNote": null
+    },
+    {
+      "number": 62,
+      "prompt": "Thevenin’s equivalent voltage is:",
+      "options": {
+        "A": "The voltage across the open-circuited load terminals",
+        "B": "The short-circuit current at the load terminals",
+        "C": "The power across the load",
+        "D": "The voltage across the entire network"
+      },
+      "correctOption": "A",
+      "needsReview": false,
+      "reviewNote": null
+    },
+    {
+      "number": 63,
+      "prompt": "In Common Base configuration, the input and output terminals are:",
+      "options": {
+        "A": "Base and Collector",
+        "B": "Emitter and Collector",
+        "C": "Base and Emitter",
+        "D": "Emitter and Base"
+      },
+      "correctOption": "B",
+      "needsReview": false,
+      "reviewNote": null
+    },
+    {
+      "number": 64,
+      "prompt": "The efficiency of a Class B push-pull amplifier is approximately:",
+      "options": {
+        "A": "25%",
+        "B": "50%",
+        "C": "78.5%",
+        "D": "100%"
+      },
+      "correctOption": "C",
+      "needsReview": false,
+      "reviewNote": null
+    },
+    {
+      "number": 65,
+      "prompt": "How many NOR gates are needed to implement an AND gate?",
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "4"
+      },
+      "correctOption": "C",
+      "needsReview": false,
+      "reviewNote": null
+    },
+    {
+      "number": 66,
+      "prompt": "During a DMA transfer, the CPU is:",
+      "options": {
+        "A": "Completely shut down",
+        "B": "Actively involved in data transfer",
+        "C": "Bypassed or put on hold",
+        "D": "Reset"
+      },
+      "correctOption": "C",
+      "needsReview": false,
+      "reviewNote": null
+    },
+    {
+      "number": 67,
+      "prompt": "What is the range of an unsigned 8-bit binary number?",
+      "options": {
+        "A": "-128 to 127",
+        "B": "0 to 255",
+        "C": "-255 to 255",
+        "D": "-127 to 128"
+      },
+      "correctOption": "B",
+      "needsReview": false,
+      "reviewNote": null
+    },
+    {
+      "number": 68,
+      "prompt": "What is the purpose of the interrupt flag in microcontrollers?",
+      "options": {
+        "A": "To indicate an interrupt request has occurred",
+        "B": "To disable all interrupts",
+        "C": "To reset the CPU",
+        "D": "To increase CPU speed"
+      },
+      "correctOption": "A",
+      "needsReview": false,
+      "reviewNote": null
+    },
+    {
+      "number": 69,
+      "prompt": "Which of the following is an example of indirect recursion?",
+      "options": {
+        "A": "Function ‘X’ calls itself directly",
+        "B": "Function ‘X’ call’s function ‘Y’, which calls function ‘X’",
+        "C": "Function ‘X’ call’s function ‘X’ twice",
+        "D": "Function ‘X’ calls no other functions"
+      },
+      "correctOption": "B",
+      "needsReview": false,
+      "reviewNote": null
+    },
+    {
+      "number": 70,
+      "prompt": "How is a friend function declared inside a class?",
+      "options": {
+        "A": "By using the keyword friend before the function declaration",
+        "B": "By defining the function inside the class without friend keyword",
+        "C": "By declaring the function as public",
+        "D": "By declaring the function as private"
+      },
+      "correctOption": "A",
+      "needsReview": false,
+      "reviewNote": null
+    },
+    {
+      "number": 71,
+      "prompt": "What happens when a derived class overrides a base class method?",
+      "options": {
+        "A": "Base class method is called",
+        "B": "Derived class method replaces base class method",
+        "C": "Both methods run simultaneously",
+        "D": "Program throws an error"
+      },
+      "correctOption": "B",
+      "needsReview": false,
+      "reviewNote": null
+    },
+    {
+      "number": 72,
+      "prompt": "How do you declare a virtual function in C++?",
+      "options": {
+        "A": "virtual void func();",
+        "B": "void virtual func();",
+        "C": "void func() virtual;",
+        "D": "void func();"
+      },
+      "correctOption": "A",
+      "needsReview": false,
+      "reviewNote": null
+    },
+    {
+      "number": 73,
+      "prompt": "What happens if an exception is thrown but not caught?",
+      "options": {
+        "A": "Program continues normally",
+        "B": "The exception is ignored",
+        "C": "Program crashes or terminates",
+        "D": "The exception is logged and ignored"
+      },
+      "correctOption": "C",
+      "needsReview": false,
+      "reviewNote": null
+    },
+    {
+      "number": 74,
+      "prompt": "The CPI (Cycles Per Instruction) in an ideal pipeline is:",
+      "options": {
+        "A": "0",
+        "B": "1",
+        "C": "n",
+        "D": "Depends on clock speed"
+      },
+      "correctOption": "B",
+      "needsReview": false,
+      "reviewNote": null
+    },
+    {
+      "number": 75,
+      "prompt": "Increasing cache size generally:",
+      "options": {
+        "A": "Always improves performance",
+        "B": "Improves hit ratio but may increase access time",
+        "C": "Reduces both hit ratio and access time",
+        "D": "Does not affect system performance"
+      },
+      "correctOption": "B",
+      "needsReview": false,
+      "reviewNote": null
+    },
+    {
+      "number": 76,
+      "prompt": "In DMA, the data transfer is directly between:",
+      "options": {
+        "A": "CPU and memory",
+        "B": "CPU and I/O",
+        "C": "I/O device and memory",
+        "D": "Cache and registers"
+      },
+      "correctOption": "C",
+      "needsReview": false,
+      "reviewNote": null
+    },
+    {
+      "number": 77,
+      "prompt": "Which of the following is not a VHDL modeling style?",
+      "options": {
+        "A": "Behavioral",
+        "B": "Structural",
+        "C": "Dataflow",
+        "D": "Algorithmic"
+      },
+      "correctOption": "D",
+      "needsReview": false,
+      "reviewNote": null
+    },
+    {
+      "number": 78,
+      "prompt": "Which protocol provides connectionless, unreliable service?",
+      "options": {
+        "A": "TCP",
+        "B": "UDP",
+        "C": "ICMP",
+        "D": "HTTP"
+      },
+      "correctOption": "B",
+      "needsReview": false,
+      "reviewNote": null
+    },
+    {
+      "number": 79,
+      "prompt": "Which command is used in Windows to view the ARP cache?",
+      "options": {
+        "A": "ipconfig",
+        "B": "arp -a",
+        "C": "ping",
+        "D": "netstat"
+      },
+      "correctOption": "B",
+      "needsReview": false,
+      "reviewNote": null
+    },
+    {
+      "number": 80,
+      "prompt": "Port number 25 is associated with which protocol?",
+      "options": {
+        "A": "HTTP",
+        "B": "FTP",
+        "C": "SMTP",
+        "D": "Telnet"
+      },
+      "correctOption": "C",
+      "needsReview": false,
+      "reviewNote": null
+    },
+    {
+      "number": 81,
+      "prompt": "What does FTP stand for?",
+      "options": {
+        "A": "File Transfer Protocol",
+        "B": "Fast Transfer Protocol",
+        "C": "File Transmission Process",
+        "D": "File Transfer Program"
+      },
+      "correctOption": "A",
+      "needsReview": false,
+      "reviewNote": null
+    },
+    {
+      "number": 82,
+      "prompt": "Which layer of the OSI model does SSL operate on?",
+      "options": {
+        "A": "Application",
+        "B": "Transport",
+        "C": "Network",
+        "D": "Data Link"
+      },
+      "correctOption": "B",
+      "needsReview": true,
+      "reviewNote": "SSL/TLS sits between Transport and Application."
+    },
+    {
+      "number": 83,
+      "prompt": "In FSM, the initial state is also called:",
+      "options": {
+        "A": "Final state",
+        "B": "Start state",
+        "C": "Idle state",
+        "D": "Temporary state"
+      },
+      "correctOption": "B",
+      "needsReview": false,
+      "reviewNote": null
+    },
+    {
+      "number": 84,
+      "prompt": "In CFG, ε represents:",
+      "options": {
+        "A": "Terminal",
+        "B": "non-terminal",
+        "C": "Empty string",
+        "D": "Start symbol"
+      },
+      "correctOption": "C",
+      "needsReview": false,
+      "reviewNote": null
+    },
+    {
+      "number": 85,
+      "prompt": "The Halting Problem for Turing Machines is:",
+      "options": {
+        "A": "Decidable",
+        "B": "Undecidable",
+        "C": "Always halts",
+        "D": "Only for deterministic Turing Machines"
+      },
+      "correctOption": "B",
+      "needsReview": false,
+      "reviewNote": null
+    },
+    {
+      "number": 86,
+      "prompt": "Vector displays directly control the:",
+      "options": {
+        "A": "Brightness of each pixel",
+        "B": "Position of the electron beam",
+        "C": "Colour of the pixels only",
+        "D": "Refresh rate of the monitor"
+      },
+      "correctOption": "B",
+      "needsReview": false,
+      "reviewNote": null
+    },
+    {
+      "number": 87,
+      "prompt": "Which of the following properties is NOT preserved under shear?",
+      "options": {
+        "A": "Parallelism",
+        "B": "Area",
+        "C": "Angles",
+        "D": "Collinearity"
+      },
+      "correctOption": "C",
+      "needsReview": false,
+      "reviewNote": null
+    },
+    {
+      "number": 88,
+      "prompt": "In a circular doubly linked list, the previous pointer of the first node points to:",
+      "options": {
+        "A": "Null",
+        "B": "Last node",
+        "C": "Second node",
+        "D": "Itself"
+      },
+      "correctOption": "B",
+      "needsReview": false,
+      "reviewNote": null
+    },
+    {
+      "number": 89,
+      "prompt": "Time complexity of Merge Sort in the best case is:",
+      "options": {
+        "A": "O(n)",
+        "B": "O(n log n)",
+        "C": "O(n²)",
+        "D": "O(log n)"
+      },
+      "correctOption": "B",
+      "needsReview": false,
+      "reviewNote": null
+    },
+    {
+      "number": 90,
+      "prompt": "If mutual exclusion is not enforced, what can occur?",
+      "options": {
+        "A": "Starvation",
+        "B": "Semaphore overflow",
+        "C": "Deadlock",
+        "D": "Race condition"
+      },
+      "correctOption": "D",
+      "needsReview": false,
+      "reviewNote": null
+    },
+    {
+      "number": 91,
+      "prompt": "A page fault occurs when:",
+      "options": {
+        "A": "The CPU is idle",
+        "B": "A page is already in memory",
+        "C": "A process tries to access a page not in memory",
+        "D": "Memory is full"
+      },
+      "correctOption": "C",
+      "needsReview": false,
+      "reviewNote": null
+    },
+    {
+      "number": 92,
+      "prompt": "Agile model is most suitable for:",
+      "options": {
+        "A": "Projects with fixed requirements",
+        "B": "Projects with changing requirements",
+        "C": "Small, low-risk projects only",
+        "D": "Projects without customer interaction"
+      },
+      "correctOption": "B",
+      "needsReview": false,
+      "reviewNote": null
+    },
+    {
+      "number": 93,
+      "prompt": "Which testing is performed after fixing defects to ensure previous functionality still works?",
+      "options": {
+        "A": "Unit testing",
+        "B": "Smoke testing",
+        "C": "Acceptance testing",
+        "D": "Regression testing"
+      },
+      "correctOption": "D",
+      "needsReview": false,
+      "reviewNote": null
+    },
+    {
+      "number": 94,
+      "prompt": "Which UML diagram shows system functionality from a user perspective?",
+      "options": {
+        "A": "Class Diagram",
+        "B": "Deployment Diagram",
+        "C": "Sequence Diagram",
+        "D": "Use Case Diagram"
+      },
+      "correctOption": "D",
+      "needsReview": false,
+      "reviewNote": null
+    },
+    {
+      "number": 95,
+      "prompt": "Which principle of OOD promotes code reusability?",
+      "options": {
+        "A": "Encapsulation",
+        "B": "Inheritance",
+        "C": "Abstraction",
+        "D": "Polymorphism"
+      },
+      "correctOption": "B",
+      "needsReview": false,
+      "reviewNote": null
+    },
+    {
+      "number": 96,
+      "prompt": "Which AI application helps in self-driving cars?",
+      "options": {
+        "A": "Natural Language Processing",
+        "B": "Expert Systems",
+        "C": "Computer Vision",
+        "D": "Machine Learning"
+      },
+      "correctOption": "C",
+      "needsReview": false,
+      "reviewNote": null
+    },
+    {
+      "number": 97,
+      "prompt": "A* search combines the features of:",
+      "options": {
+        "A": "Depth-First Search and Breadth-First Search",
+        "B": "Dijkstra’s Algorithm and Greedy Best-First Search",
+        "C": "Bubble Sort and Quick Sort",
+        "D": "Prim’s and Kruskal’s Algorithms"
+      },
+      "correctOption": "B",
+      "needsReview": false,
+      "reviewNote": null
+    },
+    {
+      "number": 98,
+      "prompt": "Which symbol is used for negation in FOPL?",
+      "options": {
+        "A": "∧",
+        "B": "∨",
+        "C": "¬",
+        "D": "→"
+      },
+      "correctOption": "C",
+      "needsReview": false,
+      "reviewNote": null
+    },
+    {
+      "number": 99,
+      "prompt": "Sentiment analysis determines:",
+      "options": {
+        "A": "The grammar of text",
+        "B": "Named entities",
+        "C": "The topic of text",
+        "D": "The emotion or opinion expressed in text"
+      },
+      "correctOption": "D",
+      "needsReview": false,
+      "reviewNote": null
+    },
+    {
+      "number": 100,
+      "prompt": "If the learning rate is too low, what is likely to happen?",
+      "options": {
+        "A": "Model converges quickly",
+        "B": "Model diverges",
+        "C": "Model converges very slowly",
+        "D": "Model always overfits"
+      },
+      "correctOption": "C",
+      "needsReview": false,
+      "reviewNote": null
+    }
+  ]
+}

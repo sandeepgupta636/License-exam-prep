@@ -1,0 +1,254 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+enum Role {
+  STUDENT
+  ADMIN
+}
+
+enum AnswerOption {
+  A
+  B
+  C
+  D
+}
+
+enum PaymentStatus {
+  PENDING
+  SUCCESS
+  FAILED
+  REFUNDED
+}
+
+enum SubscriptionStatus {
+  ACTIVE
+  SUSPENDED
+  CANCELED
+  EXPIRED
+}
+
+enum SubscriptionPlanCode {
+  MONTHLY
+  THREE_MONTHS
+  YEARLY
+}
+
+model User {
+  id            String        @id @default(cuid())
+  name          String?
+  email         String?       @unique
+  emailVerified DateTime?     @db.Timestamptz(3)
+  image         String?
+  passwordHash  String?
+  role          Role          @default(STUDENT)
+  accounts      Account[]
+  sessions      Session[]
+  quizAttempts  QuizAttempt[]
+  subscriptions Subscription[]
+  payments      PaymentTransaction[]
+  adminActions  AdminAuditLog[]
+  createdAt     DateTime      @default(now()) @db.Timestamptz(3)
+  updatedAt     DateTime      @updatedAt @db.Timestamptz(3)
+
+  @@index([role])
+}
+
+model PaymentGateway {
+  id                    String   @id @default(cuid())
+  code                  String   @unique
+  name                  String
+  enabled               Boolean  @default(false)
+  encryptedMerchantData String?  @db.Text
+  createdAt             DateTime @default(now()) @db.Timestamptz(3)
+  updatedAt             DateTime @updatedAt @db.Timestamptz(3)
+}
+
+model SubscriptionPlan {
+  id        String              @id @default(cuid())
+  code      SubscriptionPlanCode @unique
+  name      String
+  days      Int
+  discountPercent Int
+  enabled   Boolean             @default(true)
+  createdAt DateTime            @default(now()) @db.Timestamptz(3)
+  updatedAt DateTime            @updatedAt @db.Timestamptz(3)
+  subscriptions Subscription[]
+  payments      PaymentTransaction[]
+}
+
+model SubscriptionPricing {
+  id             String   @id @default("default")
+  basePricePaisa Int
+  updatedAt      DateTime @updatedAt @db.Timestamptz(3)
+}
+
+model PaymentTransaction {
+  id             String        @id @default(cuid())
+  reference      String        @unique
+  idempotencyKey String        @unique
+  studentId      String
+  gatewayCode    String
+  planId         String?
+  licenseKey     String?
+  amountPaisa    Int
+  discountPercent Int           @default(0)
+  status         PaymentStatus @default(PENDING)
+  providerReference String?
+  checkoutUrl    String?
+  verifiedAt     DateTime?     @db.Timestamptz(3)
+  createdAt      DateTime      @default(now()) @db.Timestamptz(3)
+  updatedAt      DateTime      @updatedAt @db.Timestamptz(3)
+  student        User          @relation(fields: [studentId], references: [id], onDelete: Restrict)
+  plan           SubscriptionPlan? @relation(fields: [planId], references: [id], onDelete: Restrict)
+  subscription   Subscription?
+
+  @@index([studentId, createdAt])
+  @@index([status, createdAt])
+}
+
+model Subscription {
+  id          String             @id @default(cuid())
+  studentId   String
+  planId      String
+  paymentId   String?            @unique
+  licenseKey  String
+  purchasedPricePaisa Int       @default(0)
+  purchasedDiscountPercent Int  @default(0)
+  startAt     DateTime           @db.Timestamptz(3)
+  expiresAt   DateTime           @db.Timestamptz(3)
+  status      SubscriptionStatus @default(ACTIVE)
+  createdAt   DateTime           @default(now()) @db.Timestamptz(3)
+  updatedAt   DateTime           @updatedAt @db.Timestamptz(3)
+  student     User               @relation(fields: [studentId], references: [id], onDelete: Restrict)
+  plan        SubscriptionPlan   @relation(fields: [planId], references: [id], onDelete: Restrict)
+  payment     PaymentTransaction? @relation(fields: [paymentId], references: [id], onDelete: Restrict)
+  auditLogs   AdminAuditLog[]
+
+  @@index([studentId, licenseKey, status, expiresAt])
+}
+
+model AdminAuditLog {
+  id             String        @id @default(cuid())
+  adminId        String
+  action         String
+  entityType     String
+  entityId       String
+  details        Json
+  createdAt      DateTime      @default(now()) @db.Timestamptz(3)
+  admin          User          @relation(fields: [adminId], references: [id], onDelete: Restrict)
+  subscription   Subscription? @relation(fields: [subscriptionId], references: [id], onDelete: SetNull)
+  subscriptionId String?
+
+  @@index([entityType, entityId, createdAt])
+}
+
+model Quiz {
+  id               String         @id @default(cuid())
+  slug             String         @unique
+  title            String
+  description      String         @db.Text
+  sourceDisclaimer String         @db.Text
+  durationMinutes  Int
+  totalMarks       Int
+  isPublished      Boolean        @default(false)
+  questions        QuizQuestion[]
+  attempts         QuizAttempt[]
+  createdAt        DateTime       @default(now()) @db.Timestamptz(3)
+  updatedAt        DateTime       @updatedAt @db.Timestamptz(3)
+
+  @@index([isPublished])
+}
+
+model QuizQuestion {
+  id             String              @id @default(cuid())
+  quizId         String
+  number         Int
+  prompt         String              @db.Text
+  optionA        String              @db.Text
+  optionB        String              @db.Text
+  optionC        String              @db.Text
+  optionD        String              @db.Text
+  correctOption  AnswerOption
+  points         Int                 @default(1)
+  needsReview    Boolean             @default(false)
+  reviewNote     String?             @db.Text
+  quiz           Quiz                @relation(fields: [quizId], references: [id], onDelete: Cascade)
+  attemptAnswers QuizAttemptAnswer[]
+
+  @@unique([quizId, number])
+  @@index([quizId])
+}
+
+model QuizAttempt {
+  id            String              @id @default(cuid())
+  quizId        String
+  userId        String
+  startedAt     DateTime            @default(now()) @db.Timestamptz(3)
+  expiresAt     DateTime            @db.Timestamptz(3)
+  submittedAt   DateTime?           @db.Timestamptz(3)
+  score         Int?
+  possibleScore Int?
+  quiz          Quiz                @relation(fields: [quizId], references: [id], onDelete: Cascade)
+  user          User                @relation(fields: [userId], references: [id], onDelete: Cascade)
+  answers       QuizAttemptAnswer[]
+
+  @@index([userId, submittedAt])
+  @@index([quizId, userId, submittedAt])
+}
+
+model QuizAttemptAnswer {
+  id             String        @id @default(cuid())
+  attemptId      String
+  questionId     String
+  selectedOption AnswerOption?
+  correctOption  AnswerOption?
+  isCorrect      Boolean?
+  attempt        QuizAttempt   @relation(fields: [attemptId], references: [id], onDelete: Cascade)
+  question       QuizQuestion  @relation(fields: [questionId], references: [id], onDelete: Cascade)
+
+  @@unique([attemptId, questionId])
+  @@index([questionId])
+}
+
+model Account {
+  id                String  @id @default(cuid())
+  userId            String
+  type              String
+  provider          String
+  providerAccountId String
+  refresh_token     String? @db.Text
+  access_token      String? @db.Text
+  expires_at        Int?
+  token_type        String?
+  scope             String?
+  id_token          String? @db.Text
+  session_state     String?
+  user              User    @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([provider, providerAccountId])
+  @@index([userId])
+}
+
+model Session {
+  id           String   @id @default(cuid())
+  sessionToken String   @unique
+  userId       String
+  expires      DateTime @db.Timestamptz(3)
+  user         User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId])
+}
+
+model VerificationToken {
+  identifier String
+  token      String   @unique
+  expires    DateTime @db.Timestamptz(3)
+
+  @@unique([identifier, token])
+}
